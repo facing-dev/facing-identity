@@ -1,0 +1,17 @@
+{
+  "name": "facing-identity",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "dist/main.mjs",
+  "module": "dist/main.mjs",
+  "scripts": {
+    "watch": "./node_modules/.bin/tsc --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "typescript": "^6.0.2"
+  }
+}
